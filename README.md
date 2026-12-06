@@ -15,7 +15,8 @@ Polka is a native macOS utility that puts an app launcher, clipboard history, re
 Open Polka with **⌘⇧Space**, its menu bar icon, or by hovering over the camera notch. It also works on displays without a notch.
 
 - **Launch apps.** Search by name, initials, or letters in order, like `sfr` for Safari. Search also handles small typos and the wrong keyboard layout. When several app names match directly, Polka ranks the ones you launched most often in the last seven days first.
-- **Calculate and convert.** Type `1250 * 3`, `10 inches in cm`, or `18:00 Moscow in London`. See the result immediately and press Enter to copy it.
+- **Calculate and convert.** Type `1250 * 3`, `10 inches in cm`, `18:00 Moscow in London`, `255 to hex`, or `1704067200 to UTC`. See the result immediately and press Enter to copy it.
+- **Open Quick Links.** Save web URLs and app deep links with an optional name, search them directly from the launcher, and manage them in **Quick Links** (**⌘N** to create, **⌘E** to edit, **⌘⌫** to delete).
 - **Search across your clipboard and snippets.** Find saved text directly from the launcher, including words recognized in copied images.
 
 ## Keep useful things within reach
@@ -52,9 +53,11 @@ Check battery charge, memory pressure, storage space, and network traffic from t
 
 ![System Status overview](docs/screenshots/system-status.png)
 
-### Emoji and activity indicators
+### Emoji, themes, and activity indicators
 
 Find emoji by name or keyword, browse categories, and choose a skin tone. Copy or paste your selection from the keyboard.
+
+Customize the shelf's colors in **Settings → Themes**. Choose from 32 built-in themes across Popular, Neutral, Vibrant, and Pastel categories, or edit, duplicate, and save your own palettes.
 
 Optional camera and microphone indicators sit by the notch while those devices are active. You can switch each indicator on or off independently.
 
@@ -98,8 +101,9 @@ Open the shelf, type to search, use the arrow keys to select a result, and press
 | Use the selected result | Enter |
 | Copy a clipboard entry, snippet, or emoji without pasting | ⇧Enter |
 | Preview a clipboard entry or snippet | ⌘Enter |
-| Create a snippet while in Snippets | ⌘N |
-| Save a snippet while editing | ⌘Enter |
+| Create a snippet or quick link | ⌘N |
+| Edit or delete the selected quick link | ⌘E / ⌘⌫ |
+| Save a snippet or quick link while editing | ⌘Enter |
 
 Change the global shortcuts and app language in settings. Disable built-in tools you do not use in **Settings → Built-in Apps**.
 
